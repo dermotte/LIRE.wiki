@@ -9,7 +9,7 @@ image retrieval (CBIR). There is no complete list of features, but these are som
   * Visual words based on [SIFT](http://en.wikipedia.org/wiki/Scale-invariant_feature_transform) and [SURF](http://en.wikipedia.org/wiki/SURF)
   * Approximate fast search based on hashing and metric indexing.
 
-Furthermore, methods for searching the index based on [[http://lucene.apache.org|Lucene]] are provided.
+Furthermore, methods for searching the index based on [Lucene](http://lucene.apache.org) are provided.
 
 The LIRE library started out as part of the Caliph & Emir project and aimed to provide the CBIR features of Caliph & Emir 
 to other Java projects in an easy and light weight way. In the meantime it has turned out as big and interesting project itself.
